@@ -1,0 +1,9 @@
+[package]
+name = "devbootstrap"
+version = "0.1.0"
+edition = "2021"
+description = "Verify development tools and generate project starters"
+
+[[bin]]
+name = "devbootstrap"
+path = "src/main.rs"
